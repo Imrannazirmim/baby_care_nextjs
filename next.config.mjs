@@ -2,8 +2,6 @@
 const nextConfig = {
     // Optimizations for production
     reactStrictMode: true,
-    swcMinify: true,
-    compress: true,
 
     // Image optimization
     images: {
